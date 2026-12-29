@@ -1,0 +1,12 @@
+node_modules/
+*.log
+.DS_Store
+__pycache__/
+*.pyc
+
+# Локальные резервные копии (см. backups/README.md) — не хранятся в Git
+backups/*.tar.gz
+backups/*.zip
+
+# Случайные архивы проекта в корне
+*.zip

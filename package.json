@@ -1,0 +1,13 @@
+{
+  "name": "academ-sql",
+  "version": "1.0.0",
+  "description": "Интерактивный учебник SQL для подготовки к собеседованию junior-аналитика данных",
+  "private": true,
+  "scripts": {
+    "serve": "python3 serve.py 8080",
+    "verify": "node tools/verify-tasks.cjs"
+  },
+  "devDependencies": {
+    "sql.js": "^1.17.0"
+  }
+}

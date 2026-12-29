@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title id="page-title">ACADEM_SQL — интерактивный учебник SQL для junior-аналитика</title>
+  <meta name="description" content="Интерактивный учебник SQL с нуля: 20 уроков, две базы песочницы, проверка заданий, квизы и итоговый проект — подготовка к собеседованию аналитика данных.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="ACADEM_SQL — интерактивный учебник SQL">
+  <meta property="og:description" content="20 уроков SQL с нуля до junior-аналитика: база SQLite работает прямо в браузере (WASM), задания с автопроверкой, песочница, квизы и игровой центр.">
+  <meta property="og:url" content="https://github.com/alxbykov-dev/ACADEM_SQL">
+  <meta name="theme-color" content="#1f6feb">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📊</text></svg>">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="logo">📊 ACADEM<span>_SQL</span><span class="ver" title="Версия сайта">v26.38</span></div>
+    <div class="topbar-title" id="topbar-title">Интерактивный учебник SQL · с нуля до junior-аналитика · подготовка к собеседованию</div>
+    <div class="progress-wrap">
+      <div class="progress-label" id="progress-label">Пройдено: 0 / 20</div>
+      <div class="progress-bar"><div id="progress-fill"></div></div>
+    </div>
+    <div class="lang-switch" role="group" aria-label="Language / Язык">
+      <button id="lang-ru" type="button" aria-pressed="true">RU</button>
+      <button id="lang-en" type="button" aria-pressed="false">EN</button>
+    </div>
+    <button id="nav-toggle" class="nav-toggle" type="button" aria-label="Меню уроков" aria-expanded="false">☰ Уроки</button>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar"><nav id="nav"></nav></aside>
+    <main id="content"></main>
+  </div>
+
+  <div id="loading">⏳ Загрузка учебной базы данных…</div>
+
+  <script src="vendor/sql-wasm.js"></script>
+  <script src="assets/db.js"></script>
+  <script src="assets/lessons-a.js"></script>
+  <script src="assets/lessons-b.js"></script>
+  <script src="assets/examples-extra.js"></script>
+  <script src="assets/resources.js"></script>
+  <script src="assets/lessons-c.js"></script>
+  <script src="assets/lessons-d.js"></script>
+  <script src="assets/i18n-en.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>
