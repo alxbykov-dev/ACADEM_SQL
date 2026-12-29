@@ -3,6 +3,8 @@
 
 # ACADEM_SQL — интерактивный учебник SQL
 
+**Язык:** Русский · [English](README.en.md)
+
 **Репозиторий:** https://github.com/alxbykov-dev/ACADEM_SQL · GitHub: [@alxbykov-dev](https://github.com/alxbykov-dev)
 **🌐 Живая версия:** https://alxbykov-dev.github.io/ACADEM_SQL/
 
