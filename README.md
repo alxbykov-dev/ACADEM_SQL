@@ -48,7 +48,7 @@
 - **БД в браузере:** SQLite через sql.js (WASM), вендоренная версия в `vendor/`
 - **Локальный сервер:** Python 3 (`serve.py`, только стандартная библиотека)
 - **Проверка:** Node.js скрипт-верификатор + GitHub Actions (CI на каждый push/PR)
-- **Деплой не требуется:** проект — статичный код в публичном репозитории; запуск локально — `python3 serve.py 8080`
+- **Публичная версия:** GitHub Pages — https://alxbykov-dev.github.io/ACADEM_SQL/ (автоматический деплой из ветки `main` при каждом push, workflow `pages.yml`); локальный запуск — `python3 serve.py 8080`
 
 ## Быстрый старт
 
@@ -90,7 +90,7 @@ node tools/verify-tasks.cjs
 ├── docs/                 # исследование вакансий, план обучения на 7 дней
 ├── backups/              # скрипт локального бэкапа (архивы в Git не хранятся)
 ├── screenshots/          # скриншоты интерфейса для этого README
-└── .github/workflows/    # CI-верификация (verify.yml)
+└── .github/workflows/    # CI-верификация (verify.yml) и деплой на GitHub Pages (pages.yml)
 ```
 
 ## Документация
