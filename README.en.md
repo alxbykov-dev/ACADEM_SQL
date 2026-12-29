@@ -12,7 +12,7 @@ An interactive SQL tutorial **from scratch to junior data analyst**, with interv
 A portfolio project: the tutorial runs entirely in the browser — SQLite is powered by
 [sql.js](https://github.com/sql-js/sql.js) (WebAssembly); no server or DBMS installation is needed.
 
-> Current version: **v26.39** (format vYY.NN; the number is shown in the site header and grows with every change).
+> Current version: **v26.40** (format vYY.NN; the number is shown in the site header and grows with every change).
 
 ## What it looks like
 

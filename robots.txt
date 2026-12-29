@@ -1,0 +1,5 @@
+# ACADEM_SQL — сайт закрыт от индексации поисковыми системами.
+# Основную работу делает <meta name="robots" content="noindex, nofollow"> в index.html;
+# этот файл — дополнительная защита (GitHub Pages отдаёт его по адресу /ACADEM_SQL/robots.txt).
+User-agent: *
+Disallow: /
